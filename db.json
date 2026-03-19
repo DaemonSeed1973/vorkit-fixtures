@@ -1,0 +1,43 @@
+{
+  "users": [
+    { "id": 1, "name": "Alice", "email": "alice@example.com", "role": "admin", "active": true, "score": 98.5 },
+    { "id": 2, "name": "Bob", "email": "bob@example.com", "role": "user", "active": true, "score": 74.0 },
+    { "id": 3, "name": "Carol", "email": "carol@example.com", "role": "user", "active": false, "score": 55.25 },
+    { "id": 4, "name": "Dave", "email": "dave@example.com", "role": "moderator", "active": true, "score": 88.0 },
+    { "id": 5, "name": "Eve", "email": "eve@example.com", "role": "user", "active": false, "score": 12.1 }
+  ],
+  "posts": [
+    { "id": 1, "title": "Hello World", "body": "First post body", "userId": 1, "views": 150, "tags": ["swift", "ios"] },
+    { "id": 2, "title": "VorKit Intro", "body": "An introduction to VorKit networking", "userId": 1, "views": 320, "tags": ["swift", "networking"] },
+    { "id": 3, "title": "Concurrency Tips", "body": "Using async/await in Swift", "userId": 2, "views": 210, "tags": ["swift", "concurrency"] },
+    { "id": 4, "title": "JSON Parsing", "body": "Decoding complex JSON structures", "userId": 3, "views": 90, "tags": ["json", "swift"] },
+    { "id": 5, "title": "Unit Testing", "body": "Writing tests with Swift Testing", "userId": 4, "views": 400, "tags": ["testing", "swift"] }
+  ],
+  "comments": [
+    { "id": 1, "postId": 1, "body": "Great post!", "userId": 2 },
+    { "id": 2, "postId": 1, "body": "Very helpful, thanks.", "userId": 3 },
+    { "id": 3, "postId": 2, "body": "Love VorKit.", "userId": 4 },
+    { "id": 4, "postId": 3, "body": "Async/await is the future.", "userId": 1 },
+    { "id": 5, "postId": 5, "body": "Tests are essential.", "userId": 2 }
+  ],
+  "products": [
+    { "id": 1, "name": "Widget A", "price": 9.99, "currency": "GBP", "inStock": true, "category": "widgets" },
+    { "id": 2, "name": "Gadget B", "price": 49.99, "currency": "GBP", "inStock": false, "category": "gadgets" },
+    { "id": 3, "name": "Doohickey C", "price": 4.50, "currency": "GBP", "inStock": true, "category": "misc" },
+    { "id": 4, "name": "Thingamajig D", "price": 124.00, "currency": "GBP", "inStock": true, "category": "gadgets" },
+    { "id": 5, "name": "Whatchamacallit E", "price": 0.99, "currency": "GBP", "inStock": true, "category": "misc" }
+  ],
+  "tags": [
+    { "id": 1, "label": "swift" },
+    { "id": 2, "label": "ios" },
+    { "id": 3, "label": "networking" },
+    { "id": 4, "label": "concurrency" },
+    { "id": 5, "label": "testing" }
+  ],
+  "profile": {
+    "name": "VorKit Test API",
+    "version": "1.0.0",
+    "description": "Fixture data for VorKit integration tests",
+    "maintainer": "rjstelling"
+  }
+}
